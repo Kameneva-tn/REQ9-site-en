@@ -1979,3 +1979,6 @@ footer .fgrid li{margin-bottom:6px!important}
 /* Таня 19.12: «One step ahead» intro bigger */
 .s-row .s-intro{font-size:clamp(13px,1.05vw,19px)!important;line-height:1.55!important;max-width:min(33vw,620px)!important}
 @media (max-width:900px){.s-row .s-intro{font-size:14px!important;max-width:none!important}}
+/* Таня 19.12: home cards photos back on DESKTOP only */
+@media(min-width:861px){.wk-c::after,.wk-c::before{display:block}}
+@media(max-width:860px){.wk-c img.wk-ph{display:none}}

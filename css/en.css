@@ -1,0 +1,5 @@
+/* EN-only overrides (longer English words) */
+@media(max-width:860px){
+.h2.msa{font-size:clamp(30px,10vw,56px)!important}
+.sc-card b{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+}

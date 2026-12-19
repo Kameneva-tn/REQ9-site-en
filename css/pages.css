@@ -1976,3 +1976,6 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 h1 .r9{margin-left:-.044em}
 .hero .title.co2 .kick{margin-left:clamp(.5px,.28vw,5.5px)!important}
 .labwide.lw2.lcar .lpanel .h2 .g{color:inherit!important} /* Таня 2026-12-19: «в Італії» black like the heading */
+/* Таня 19.12: «One step ahead» intro bigger */
+.s-row .s-intro{font-size:clamp(13px,1.05vw,19px)!important;line-height:1.55!important;max-width:min(33vw,620px)!important}
+@media (max-width:900px){.s-row .s-intro{font-size:14px!important;max-width:none!important}}

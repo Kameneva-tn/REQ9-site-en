@@ -1975,4 +1975,4 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 h1 .r9{margin-left:0}
 .hero .title.co2 h1 .r9{margin-left:-.044em}
 .hero .title.co2 .kick{margin-left:clamp(.5px,.28vw,5.5px)!important}
-.labwide.lw2.lcar .lpanel .h2 .g{color:#fff!important} /* Таня 2026-12-19: «в Італії» white */
+.labwide.lw2.lcar .lpanel .h2 .g{color:inherit!important} /* Таня 2026-12-19: «в Італії» black like the heading */

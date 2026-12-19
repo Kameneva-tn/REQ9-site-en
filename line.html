@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@200;300;400;500;600;800&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=3">
-<link rel="stylesheet" href="css/pages.css?v=438">
+<link rel="stylesheet" href="css/pages.css?v=439">
 <link rel="stylesheet" href="css/en.css?v=5">
 </head>
 <body>
@@ -29,7 +29,7 @@
 <section class="syr" aria-label="Syringe">
   <div class="track" id="strack">
     <div>
-      <video poster="img/syringe.jpg?v=9" data-mposter="img/syringe-m.jpg" muted loop playsinline preload="metadata" aria-label="Video: REQ9 syringe, close-up details"><source src="img/syringe-m.mp4" media="(max-width:860px) and (orientation:portrait)" type="video/mp4"><source src="img/syringe.mp4?v=9" type="video/mp4"></video>
+      <video data-dposter="img/syringe.jpg?v=9" data-mposter="img/syringe-m.jpg" muted loop playsinline preload="metadata" aria-label="Video: REQ9 syringe, close-up details" data-msrc="img/syringe-m.mp4" data-dsrc="img/syringe.mp4?v=9"></video><script>(function(v){var m=screen.width<=600||matchMedia("(max-width:860px) and (orientation:portrait)").matches;v.poster=m?v.dataset.mposter:v.dataset.dposter;v.src=m?v.dataset.msrc:v.dataset.dsrc})(document.currentScript.previousElementSibling)</script>
     </div>
   </div>
   <div class="syrmark" aria-label="REQ9"><p class="kick"><span>Beauty artefact.</span><span>Every detail, by design.</span></p><img src="img/req9-logo.svg" alt="REQ9"><p class="pro">For professional use</p></div>

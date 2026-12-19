@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@200;300;400;500;600;800&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=3">
-<link rel="stylesheet" href="css/pages.css?v=438">
+<link rel="stylesheet" href="css/pages.css?v=439">
 <link rel="stylesheet" href="css/en.css?v=5">
 </head>
 <body>
 
 <header class="hero">
-  <video poster="img/hero.jpg" autoplay muted loop playsinline data-mposter="img/hero-m.jpg" aria-label="Video: face, skin, fibroblast, collagen"><source src="img/hero-m.mp4" media="(max-width:860px) and (orientation:portrait)" type="video/mp4"><source src="img/hero.mp4" type="video/mp4"></video>
+  <video data-dposter="img/hero.jpg" autoplay muted loop playsinline data-mposter="img/hero-m.jpg" aria-label="Video: face, skin, fibroblast, collagen" data-msrc="img/hero-m.mp4" data-dsrc="img/hero.mp4"></video><script>(function(v){var m=screen.width<=600||matchMedia("(max-width:860px) and (orientation:portrait)").matches;v.poster=m?v.dataset.mposter:v.dataset.dposter;v.src=m?v.dataset.msrc:v.dataset.dsrc})(document.currentScript.previousElementSibling)</script>
   <div class="shade" aria-hidden="true"></div><div class="glass l" aria-hidden="true"></div><div class="glass r" aria-hidden="true"></div>
   <canvas class="hero-grid" aria-hidden="true"></canvas>
   <div class="ihdr"><div class="hline"><i></i></div><nav class="nav" aria-label="Main menu">
@@ -66,7 +66,7 @@
   <h2 class="h2">We don't stop at one method.</h2>
   <p class="lead2">Most manufacturers become hostage to a single method. We start with the desired outcome: testing different approaches, methods and even the underlying logic of the procedure.</p>
   </div><ol class="acc">
-    <li class="open"><button type="button" aria-expanded="true"><i>01</i><h4>We analyse protocols</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>We find where a procedure loses results and work exactly there.</p></div></li>
+    <li><button type="button" aria-expanded="false"><i>01</i><h4>We analyse protocols</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>We find where a procedure loses results and work exactly there.</p></div></li>
     <li><button type="button" aria-expanded="false"><i>02</i><h4>We select formulas</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>We compare biotechnological solutions and keep the most effective ones, guided by the result in the tissue.</p></div></li>
     <li><button type="button" aria-expanded="false"><i>03</i><h4>We test in the laboratory</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Multifactor assessment and laboratory testing at every stage of development.</p></div></li>
     <li><button type="button" aria-expanded="false"><i>04</i><h4>We derive the precise code of action</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Algorithm × formula. The right formula, applied through a precisely defined protocol, delivers more than either one alone.</p></div></li>

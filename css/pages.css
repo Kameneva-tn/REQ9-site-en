@@ -1994,3 +1994,4 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:860px){.bpsv.d{display:none}.bpfigs>.bpfg>.bpsv.m{display:block;width:100%;height:100%;padding:10px;box-sizing:border-box}}
 .bpsv{overflow:hidden}
 @media(max-width:860px){.bpfigs>.bpfg>.bpsv.m{height:auto;padding:0 10px}}
+@media(hover:none){.acc button:hover h4{color:inherit}}

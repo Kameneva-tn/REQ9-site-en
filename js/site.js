@@ -319,3 +319,12 @@ let lt=0,mx=0,tap=true;m.addEventListener('touchstart',e=>{if(e.touches.length>1
 f.addEventListener('touchstart',e=>{const t=e.touches[0],b=f.getBoundingClientRect();const hx=b.left+b.width*(+r.value)/100;drag=Math.abs(t.clientX-hx)<34},{passive:true});
 f.addEventListener('touchmove',e=>{if(!drag)return;e.preventDefault();pos(e.touches[0].clientX)},{passive:false});
 f.addEventListener('touchend',()=>{drag=false},{passive:true})})})();
+/* mobile before/after: arrows + counter as a sure way to change view (Таня 19.12) */
+(function(){const bm=document.querySelector('.bams');if(!bm)return;const nav=document.createElement('div');nav.className='banav';nav.innerHTML='<button type="button" class="ba-p" aria-label="Previous view">←</button><span class="bc">1 / 3</span><button type="button" class="ba-n" aria-label="Next view">→</button>';bm.after(nav);
+const cur=()=>bm.querySelector('.ba.on');const figs=()=>[...cur().querySelectorAll('figure')];
+const idx=()=>{const r=cur(),fs=figs();let best=0,d=1e9;fs.forEach((f,i)=>{const x=Math.abs(f.offsetLeft-r.offsetLeft-r.scrollLeft);if(x<d){d=x;best=i}});return best};
+const upd=()=>{const fs=figs();nav.querySelector('.bc').textContent=(idx()+1)+' / '+fs.length};
+const go=k=>{const r=cur(),fs=figs();const i=Math.max(0,Math.min(fs.length-1,idx()+k));r.scrollTo({left:fs[i].offsetLeft-r.offsetLeft,behavior:'smooth'});setTimeout(upd,450)};
+nav.querySelector('.ba-p').addEventListener('click',()=>go(-1));nav.querySelector('.ba-n').addEventListener('click',()=>go(1));
+bm.querySelectorAll('.ba').forEach(b=>b.addEventListener('scroll',()=>{clearTimeout(b._t);b._t=setTimeout(upd,80)},{passive:true}));
+document.querySelectorAll('.batab').forEach(t=>t.addEventListener('click',()=>setTimeout(()=>{cur().scrollLeft=0;upd()},30)));upd()})();

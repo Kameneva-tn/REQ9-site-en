@@ -2022,3 +2022,4 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:900px){.pdp-im{width:100vw!important;margin-left:calc(50% - 50vw)!important;aspect-ratio:1/1.08!important}
 .pdp-im img:not(.pdp-syr){scale:1.2;object-position:30% 50%!important}
 .pdp-im .pdp-syr{height:84%!important;right:10%!important;bottom:5%!important}}
+@media(max-width:900px){.pdp-im{margin-bottom:14vw!important}}

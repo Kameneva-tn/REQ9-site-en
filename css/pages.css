@@ -2030,3 +2030,6 @@ footer .fgrid li{margin-bottom:6px!important}
 .pdp-h~.pdp-key,.pdp-h~.pdp-d{max-height:0;overflow:hidden;opacity:0;margin-top:0!important;margin-bottom:0!important;transition:max-height .55s cubic-bezier(.16,1,.3,1),opacity .3s}
 .pdp-h.open~.pdp-key,.pdp-h.open~.pdp-d{max-height:1200px;opacity:1}
 .pdp-h.open~.pdp-d{margin-top:20px!important}}
+/* fibroblast desktop dots = pulsing dots like the syringe blueprint (Таня 19.12) */
+@media(min-width:761px){.s-fib .fibk circle:not(.r):not(.m){stroke:none!important}
+.s-fib .fibk circle.r{fill:none!important;stroke:#E6FF6B!important;stroke-width:3!important;transform-box:fill-box;transform-origin:center;animation:bpkp 2.8s ease-out infinite!important;animation-delay:var(--d)!important}}

@@ -1982,3 +1982,5 @@ footer .fgrid li{margin-bottom:6px!important}
 /* Таня 19.12: home cards photos back on DESKTOP only */
 @media(min-width:861px){.wk-c::after,.wk-c::before{display:block}}
 @media(max-width:860px){.wk-c img.wk-ph{display:none}}
+/* Таня 19.12: mobile before/after — swipe between views; compare by dragging the handle only */
+@media(max-width:860px){.bams .ba input{pointer-events:none}.ba figure{touch-action:pan-x pan-y}.ba .hd::after{width:44px;height:44px}}

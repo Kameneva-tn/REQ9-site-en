@@ -2023,3 +2023,10 @@ footer .fgrid li{margin-bottom:6px!important}
 .pdp-im img:not(.pdp-syr){scale:1.2;object-position:30% 50%!important}
 .pdp-im .pdp-syr{height:84%!important;right:10%!important;bottom:5%!important}}
 @media(max-width:900px){.pdp-im{margin-bottom:14vw!important}}
+/* amino mobile: title toggles components/packaging/description (Таня 19.12) */
+@media(max-width:900px){.pdp-h{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer}
+.pdp-h::after{content:'+';flex:none;width:30px;height:30px;display:grid;place-items:center;border:1px solid currentColor;border-radius:50%;font:300 20px/1 Onest,sans-serif;transition:transform .3s,background .3s}
+.pdp-h.open::after{transform:rotate(45deg);background:#E6FF6B;border-color:#E6FF6B;color:#141416}
+.pdp-h~.pdp-key,.pdp-h~.pdp-d{max-height:0;overflow:hidden;opacity:0;margin-top:0!important;margin-bottom:0!important;transition:max-height .55s cubic-bezier(.16,1,.3,1),opacity .3s}
+.pdp-h.open~.pdp-key,.pdp-h.open~.pdp-d{max-height:1200px;opacity:1}
+.pdp-h.open~.pdp-d{margin-top:20px!important}}

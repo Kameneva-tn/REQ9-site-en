@@ -328,3 +328,6 @@ const go=k=>{const r=cur(),fs=figs();const i=Math.max(0,Math.min(fs.length-1,idx
 nav.querySelector('.ba-p').addEventListener('click',()=>go(-1));nav.querySelector('.ba-n').addEventListener('click',()=>go(1));
 bm.querySelectorAll('.ba').forEach(b=>b.addEventListener('scroll',()=>{clearTimeout(b._t);b._t=setTimeout(upd,80)},{passive:true}));
 document.querySelectorAll('.batab').forEach(t=>t.addEventListener('click',()=>setTimeout(()=>{cur().scrollLeft=0;upd()},30)));upd()})();
+/* amino mobile: title is the toggle for key facts + description (Таня 19.12) */
+(function(){const h=document.querySelector('.pdp-h');if(!h)return;const mq=matchMedia('(max-width:900px)');const set=()=>{if(mq.matches){h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded',h.classList.contains('open'))}else{h.removeAttribute('role');h.removeAttribute('tabindex');h.removeAttribute('aria-expanded')}};
+const tg=()=>{if(!mq.matches)return;h.classList.toggle('open');set()};h.addEventListener('click',tg);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}});set();mq.addEventListener&&mq.addEventListener('change',set)})();

@@ -2018,3 +2018,7 @@ footer .fgrid li{margin-bottom:6px!important}
 .big-stmt p{font-size:clamp(13px,.8vw,15px)!important;line-height:1.45!important;font-weight:300!important;color:#C9CDD2!important;max-width:30em!important}
 br.cfb{display:none!important}
 .s-row .s-intro{font-size:clamp(12px,.78vw,15px)!important;line-height:1.45!important}
+/* amino mobile: bigger box + syringe packshot (Таня 19.12) */
+@media(max-width:900px){.pdp-im{width:100vw!important;margin-left:calc(50% - 50vw)!important;aspect-ratio:1/1.08!important}
+.pdp-im img:not(.pdp-syr){scale:1.2;object-position:30% 50%!important}
+.pdp-im .pdp-syr{height:84%!important;right:10%!important;bottom:5%!important}}

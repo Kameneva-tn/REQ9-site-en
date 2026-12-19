@@ -1995,3 +1995,9 @@ footer .fgrid li{margin-bottom:6px!important}
 .bpsv{overflow:hidden}
 @media(max-width:860px){.bpfigs>.bpfg>.bpsv.m{height:auto;padding:0 10px}}
 @media(hover:none){.acc button:hover h4{color:inherit}}
+/* science: running small text in Onest, not mono (Таня 19.12 «погано читається») */
+.s-row .s-intro,.fibt p,.tc .ds,.tc .ds p,.tc p.ds,.tri-r,.tri-r p,p.tri-r,.gp-body,.gp-body p,p.gp-body{font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;letter-spacing:0!important;text-transform:none!important}
+.fibt p,.tc .ds,.tc p.ds,.tri-r,p.tri-r,.gp-body,p.gp-body{font-size:clamp(12px,.78vw,15px)!important;line-height:1.45!important}
+.fibk text:not(.h):not(.n){font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;letter-spacing:0!important}
+.tc.ds p{font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;letter-spacing:0!important;text-transform:none!important;font-size:clamp(12px,.78vw,15px)!important;line-height:1.45!important}
+.s-lead{font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;font-size:clamp(12px,.78vw,15px)!important;line-height:1.45!important;letter-spacing:0!important}

@@ -1987,3 +1987,4 @@ footer .fgrid li{margin-bottom:6px!important}
 .banav{display:none}
 @media(max-width:860px){.banav{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font:300 12px/1 "Roboto Mono",monospace;letter-spacing:.08em;color:#1A1C20}.banav button{width:44px;height:44px;border:1px solid rgba(26,28,32,.25);background:transparent;color:#1A1C20;font:400 18px/1 Onest,sans-serif;border-radius:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.banav button:active{background:#E6FF6B;border-color:#E6FF6B}
 .bams .ba.on{-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y}.bams .ba figure,.bams .ba figure *{touch-action:pan-x pan-y!important}}
+@media(max-width:900px){.dist .rg .rmap{width:100%!important;margin-left:0!important;margin-right:0!important}}

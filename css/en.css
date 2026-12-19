@@ -6,3 +6,4 @@
 /* «An innovative system»: room for the y descender and the top */
 .code2 .eq{padding-top:clamp(24px,2.8vw,56px)!important;padding-bottom:clamp(20px,2.2vw,44px)!important}
 .code2 .eq p{margin-top:clamp(18px,1.9vw,38px)!important}
+@media(max-width:860px){br.cfb{display:none}}

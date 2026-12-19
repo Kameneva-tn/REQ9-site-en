@@ -2001,3 +2001,4 @@ footer .fgrid li{margin-bottom:6px!important}
 .fibk text:not(.h):not(.n){font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;letter-spacing:0!important}
 .tc.ds p{font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;letter-spacing:0!important;text-transform:none!important;font-size:clamp(12px,.78vw,15px)!important;line-height:1.45!important}
 .s-lead{font-family:Onest,system-ui,sans-serif!important;font-weight:300!important;font-size:clamp(12px,.78vw,15px)!important;line-height:1.45!important;letter-spacing:0!important}
+@media(max-width:760px){.semhud .sh-glass.l{height:134px!important;padding-bottom:10px!important}}

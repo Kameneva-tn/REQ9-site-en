@@ -2037,3 +2037,5 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:800px){.lcar .lcs img[src*="lab-c10"]{object-position:56% 50%!important}}
 @media(max-width:800px){.lcar .lcs img[src*="lab-c11"]{object-position:45% 50%!important}}
 @media(max-width:800px){.lcar .lcs img[src*="lab-c12"]{object-position:46% 50%!important}}
+@media(min-width:861px){.hasec+.s-sec{padding-left:8.45vw;padding-right:8.45vw}}
+@media(max-width:800px){.lcar .lcs img[src*="lab-c13"]{object-position:46% 50%!important}}

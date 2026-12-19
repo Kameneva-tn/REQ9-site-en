@@ -8,3 +8,4 @@
 .code2 .eq p{margin-top:clamp(18px,1.9vw,38px)!important}
 @media(max-width:860px){br.cfb{display:none}}
 @media(max-width:860px){.sc-card b[style*="3.958vw"]{font-size:clamp(24px,7.4vw,32px)!important;overflow-wrap:normal!important;hyphens:manual!important;-webkit-hyphens:manual!important}}
+@media(min-width:861px){br.kbr{display:none}}

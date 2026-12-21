@@ -2061,3 +2061,6 @@ footer .fgrid li{margin-bottom:6px!important}
 .phero2 .bgw .bg{top:46px!important;height:var(--ih)!important}
 .phero2 .nums2.ng{margin-top:0!important}
 }
+/* Таня 2026-12-21: syringe next to the box +15% */
+.pdp-im .pdp-syr{height:71.3%!important}
+@media(max-width:900px){.pdp-im .pdp-syr{height:96.6%!important;bottom:2%!important}}

@@ -2055,3 +2055,9 @@ footer .fgrid li{margin-bottom:6px!important}
 .phero2{padding-top:min(calc(100svh - 50px),calc(46px + 144vw))!important}
 .phero2 .bgw{height:min(calc(100svh - 50px),calc(46px + 144vw))!important}
 }
+@media(max-width:860px){ /* Таня 2026-12-21: glass table overlaps the box bottom exactly at the black «Solution in prefilled syringe» text */
+.phero2{--ih:min(calc(100svh - 96px),144vw);padding-top:calc(46px + var(--ih)*.675)!important}
+.phero2 .bgw{height:calc(46px + var(--ih))!important}
+.phero2 .bgw .bg{top:46px!important;height:var(--ih)!important}
+.phero2 .nums2.ng{margin-top:0!important}
+}

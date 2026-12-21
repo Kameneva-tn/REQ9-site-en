@@ -2073,3 +2073,5 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:860px){#foot ul:has(.fsoc){display:flex;flex-direction:column}#foot ul .fsoc{order:-1;margin:0 0 22px!important}}
 #foot li.flg{display:none}
 @media(max-width:860px){#foot li.flg{display:list-item}#foot ul li.fsoc+li.flg{margin-top:14px!important}#foot ul.fbot>li:nth-child(-n+2){display:none}}
+@media(max-width:860px){footer .fbrand{grid-template-columns:auto!important;gap:12px!important;justify-items:start}footer .fbrand .about{grid-column:1!important}#foot .fgrid{position:relative}#foot ul .fsoc{position:absolute;right:0;top:var(--fst,32px);margin:0!important}}
+@media(max-width:860px){#foot .fgrid:not(:has(.fbrand img)) ul .fsoc{top:23px}}

@@ -2075,4 +2075,4 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:860px){#foot li.flg{display:list-item}#foot ul li.fsoc+li.flg{margin-top:14px!important}#foot ul.fbot>li:nth-child(-n+2){display:none}}
 @media(max-width:860px){footer .fbrand{grid-template-columns:auto!important;gap:12px!important;justify-items:start}footer .fbrand .about{grid-column:1!important}#foot .fgrid{position:relative}#foot ul .fsoc{position:absolute;right:0;top:var(--fst,32px);margin:0!important}}
 @media(max-width:860px){#foot .fgrid:not(:has(.fbrand img)) ul .fsoc{top:23px}}
-@media(min-width:861px){.s-sec:has(.s-fib) .s-lead{font-size:clamp(13px,1.05vw,19px)!important;line-height:1.55!important;font-weight:300!important;padding-right:calc(100vw - 4.7vw - min(36vw,680px))!important}}
+@media(min-width:861px){.s-sec:has(.s-fib) .s-lead{font-size:clamp(13px,1.05vw,19px)!important;line-height:1.55!important;font-weight:300!important;padding-right:calc(100vw - 4.7vw - min(66vw,1240px))!important}}

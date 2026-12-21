@@ -2064,3 +2064,4 @@ footer .fgrid li{margin-bottom:6px!important}
 /* Таня 2026-12-21: syringe next to the box +15% */
 .pdp-im .pdp-syr{height:71.3%!important}
 @media(max-width:900px){.pdp-im .pdp-syr{height:96.6%!important;bottom:2%!important}}
+#indications .acc .ab>p{max-width:72em;margin-top:.35em} /* Таня 2026-12-21: wider description, air under the title */

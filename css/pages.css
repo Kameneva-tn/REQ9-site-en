@@ -2041,3 +2041,17 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:800px){.lcar .lcs img[src*="lab-c13"]{object-position:46% 50%!important}}
 @media(min-width:861px){.sb+.s-basis{margin-left:8.45vw;margin-right:8.45vw}.sb+.s-basis>*{margin-left:0;margin-right:0}.s-basis .sc-card{translate:none!important}}
 @media(max-width:800px){.lcar .lcs img[src*="lab-c14"]{object-position:45% 50%!important}}
+@media(max-width:860px){ /* Таня 2026-12-21: new full-height 3-box visual, full screen right under the header, boxes never under the header */
+.phero2{padding-top:100svh!important}
+.phero2 .bgw{height:100svh!important;background:#7F7C91!important}
+.phero2 .bgw .bg{top:96px!important;bottom:auto!important;left:0!important;right:auto!important;width:100%!important;max-width:none!important;height:calc(100% - 96px)!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:50% 30%!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%)!important;mask-image:linear-gradient(180deg,transparent 0,#000 7%)!important}
+}
+@media(max-width:860px){ /* less empty space between header and boxes */
+.phero2{padding-top:calc(100svh - 50px)!important}
+.phero2 .bgw{height:calc(100svh - 50px)!important}
+.phero2 .bgw .bg{top:46px!important;height:calc(100% - 46px)!important}
+}
+@media(max-width:860px){ /* tall phones: cap zoom so side boxes stay in frame (≤8% crop per side) */
+.phero2{padding-top:min(calc(100svh - 50px),calc(46px + 144vw))!important}
+.phero2 .bgw{height:min(calc(100svh - 50px),calc(46px + 144vw))!important}
+}

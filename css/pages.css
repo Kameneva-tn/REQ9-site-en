@@ -2065,3 +2065,11 @@ footer .fgrid li{margin-bottom:6px!important}
 .pdp-im .pdp-syr{height:71.3%!important}
 @media(max-width:900px){.pdp-im .pdp-syr{height:96.6%!important;bottom:2%!important}}
 #indications .acc .ab>p{max-width:72em;margin-top:.35em} /* Таня 2026-12-21: wider description, air under the title */
+/* Таня 2026-12-21: footer socials as one row of icons */
+#foot .fsoc{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(14px,1.2vw,20px);margin-top:.5em}
+#foot .fsoc a,#foot .fsoc span{display:inline-flex;color:#fff;opacity:.85;transition:opacity .2s,color .2s}
+#foot .fsoc svg{width:20px;height:20px;display:block}
+@media(hover:hover){#foot .fsoc a:hover{opacity:1;color:#E6FF6B}}
+@media(max-width:860px){#foot ul:has(.fsoc){display:flex;flex-direction:column}#foot ul .fsoc{order:-1;margin:0 0 22px!important}}
+#foot li.flg{display:none}
+@media(max-width:860px){#foot li.flg{display:list-item}#foot ul li.fsoc+li.flg{margin-top:14px!important}#foot ul.fbot>li:nth-child(-n+2){display:none}}
